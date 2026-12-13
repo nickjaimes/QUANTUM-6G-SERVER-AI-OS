@@ -411,3 +411,11 @@ Last Updated: January 4, 2026
 Version: 1.0.0-alpha
 
 For questions, join our Quantum Discord or email dev@quantum6g.ai.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. EXECUTIVE SUMMARY`
+2. `2. TECHNICAL SPECIFICATIONS`
+3. `3. TECHNICAL IMPLEMENTATION`
